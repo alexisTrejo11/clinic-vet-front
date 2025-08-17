@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { HeroComponent } from "./hero/hero.component";
-import { ServicesComponent } from "./services/services.component";
+import { HeaderComponent } from "../shared/header/header.component";
+import { FooterComponent } from "../shared/footer/footer.component";
 
 @Component({
   selector: 'app-home',
-  imports: [HeroComponent, ServicesComponent],
+  imports: [HeaderComponent, FooterComponent],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 })

@@ -1,0 +1,163 @@
+header {
+    /* Fix the header at the top */
+    position: fixed;
+
+    /* Position at the top of the viewport */
+    top: 0;
+
+    /* Align to the left edge */
+    left: 0;
+
+    /* Stretch to the right edge */
+    right: 0;
+
+    /* Ensure it is above other content */
+    z-index: 1000;
+
+    /* Semi-transparent white background */
+    background: rgba(255, 255, 255, 0.95);
+
+    /* Apply a blur effect */
+    backdrop-filter: blur(20px);
+
+    /* Subtle border for separation */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+    /* Add padding for spacing */
+    padding: 1rem 2rem;
+
+    /* Smooth transitions for hover and active states */
+    transition: all 0.3s ease-in-out;
+}
+
+nav {
+    /* Use flexbox for layout */
+    display: flex;
+
+    /* Space items evenly */
+    justify-content: space-between;
+
+    /* Center items vertically */
+    align-items: center;
+
+    /* Limit the maximum width */
+    max-width: 1400px;
+
+    /* Center the nav within the header */
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+    /* Apply gradient to text */
+    background-clip: text;
+
+    /* For Safari compatibility */
+    -webkit-background-clip: text;
+
+    /* Make text transparent to show gradient */
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    /* Use flexbox for layout */
+    display: flex;
+
+    /* Remove default list styling */
+    list-style: none;
+
+    /* Space links evenly */
+    gap: 2rem;
+
+    /* Center items vertically */
+    align-items: center;
+}
+
+.nav-links a {
+    /* Remove underline from links */
+    text-decoration: none;
+
+    color: #4a5568;
+    font-weight: 500;
+
+    /* Smooth color transition */
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    /* Change color on hover */
+    color: #2d3748;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #667eea;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+.auth-buttons {
+    /* Use flexbox for layout */
+    display: flex;
+
+    /* Space buttons evenly */
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    /* Remove default border */
+    border: none;
+    /* Rounded corners */
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #667eea;
+    border: 2px solid #667eea;
+}
+
+.btn-outline:hover {
+    /* Change background on hover */
+    background: #667eea;
+
+    /* Change text color on hover */
+    color: white;
+
+    /* Slight lift effect */
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+
+    /* No border for primary button */
+    border: 2px solid transparent;
+}
+
+.btn-primary:hover {
+    /* Change background on hover */
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+
+    /* Slight lift effect */
+    transform: translateY(-2px);
+}
