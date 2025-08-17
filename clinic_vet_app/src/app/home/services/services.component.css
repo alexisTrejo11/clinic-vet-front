@@ -1,0 +1,85 @@
+.services {
+    padding: 6rem 2rem;
+    background: #f8fafc;
+}
+
+.container {
+    /* Adjusted for larger screens */
+    max-width: 1400px;
+    /* Center the container */
+    margin: 0 auto;
+}
+
+.service-grid {
+    display: grid;
+    /* Responsive grid */
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-title h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+
+    /* Gradient text */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+    /* For text gradient */
+    background-clip: text;
+
+    /* For Safari */
+    -webkit-background-clip: text;
+
+    /*To make text transparent for gradient effect */
+    -webkit-text-fill-color: transparent;
+}
+
+.section-title p {
+    font-size: 1.2rem;
+    color: #64748b;
+}
+
+.service-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.06);
+    padding: 2.5rem;
+    /* Smooth transition for hover effect */
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25 50px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1a202c
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
