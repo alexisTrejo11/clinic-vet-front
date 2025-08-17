@@ -1,0 +1,68 @@
+<app-header></app-header>
+<section class="signup">
+    <div class="auth-container">
+        <div class="auth-header">
+            <h1>Create Account</h1>
+            <p>Join Clinica Animal+ to access premium veterinary services</p>
+        </div>
+        <div class="auth-body">
+            <form action="">
+                <div class="name-fields">
+
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" placeholder="Enter your first name" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" placeholder="Enter your last name" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Create a password" />
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" class="form-control" placeholder="••••••••"
+                            required>
+                    </div>
+
+                    <div class="account-type">
+                        <label>I am a:</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="petOwner" name="accountType" value="petOwner" checked>
+                                <label for="petOwner">Pet Owner</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="veterinarian" name="accountType" value="veterinarian">
+                                <label for="veterinarian">Veterinarian</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy
+                                Policy</a></label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Create Account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+<app-footer></app-footer>
