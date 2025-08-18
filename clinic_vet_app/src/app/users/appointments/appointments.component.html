@@ -1,0 +1,37 @@
+<section>
+    <div class="content-header">
+        <h1 class="content-title">My Appoinments</h1>
+        <p class="content-subtitle">View and manage your scheduled visits</p>
+    </div>
+    <div class="content-body">
+        @if (!isModalOpen) {
+        <button class="action-button" (click)="toggleModal()">
+            <span>📅</span>
+            <span>Book New Appointment</span>
+        </button>
+        } @else {
+        <button class="action-button" (click)="toggleModal()">
+            <span>❌</span>
+            <span>Close</span>
+        </button>
+        }
+
+        <div class="appointment-list">
+            <div class="appointment-card">
+                <div class="appointment-info">
+                    <div class="appointment-date">Tomorrow, Dec 17, 2:00 PM</div>
+                    <div class="appointment-details">
+                        <strong>Bella</strong> - Routine Checkup<br>
+                        Dr. Martinez • Room 3 • Expected duration: 30 min
+                    </div>
+                </div>
+                <div>
+                    <div class="appointment-status status-confirmed">Confirmed</div>
+                    <button class="btn btn-outline" style="margin-top: 0.5rem;"
+                        onclick="cancelAppointment(1)">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>

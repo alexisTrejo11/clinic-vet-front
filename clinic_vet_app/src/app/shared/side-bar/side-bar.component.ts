@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+import { UserRole } from '../../users/dashboard/user.model';
 
 @Component({
   selector: 'app-side-bar',
@@ -7,7 +8,7 @@ import { Component } from '@angular/core';
   styleUrl: './side-bar.component.css'
 })
 export class SideBarComponent {
-  userRole: string = 'owner';
+  userRole = input.required<UserRole>();
   activeItem: string;
 
   sideBarItems = [
@@ -23,15 +24,11 @@ export class SideBarComponent {
     this.activeItem = this.sideBarItems[0].name;
   }
 
-  setUserRole(role: string) {
-    this.userRole = role;
-  }
-
 
   getSideBarItems() {
-    if (this.userRole === 'owner') {
+    if (this.userRole().toString() === 'Owner') {
       return this.sideBarItems.filter(item => item.name !== 'Payments');
-    } else if (this.userRole === 'veterinarian') {
+    } else if (this.userRole().toString() === 'Veterinarian') {
       return this.sideBarItems.filter(item => item.name !== 'My Pets');
     }
     return [];

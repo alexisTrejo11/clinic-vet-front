@@ -1,0 +1,90 @@
+<div class="pets-section">
+    <div class="content-header">
+        <!-- Header with Title and Subtitle -->
+        <h1 class="content-tile">My Pets</h1>
+        <p class="content-subtitle">Manage your furry family members</p>
+    </div>
+    <div class="content-body">
+        <!-- Modal Toggle Button -->
+        @if (!isModalOpen) {
+        <button class="action-button" (click)="toggleModal()">
+            <span>➕</span>
+            <span>Add New Pet</span>
+        </button>
+        } @else {
+        <button class="action-button" (click)="toggleModal()">
+            <span>❌</span>
+            <span>Close</span>
+        </button>
+        }
+
+
+
+        <!-- Pet Grid -->
+        <div class="pets-grid">
+            <div class="pet-card fade-in">
+                <div class="pet-header">
+                    <div class="pet-info">
+                        <h3>Bella</h3>
+                        <div class="pet-breed">Golden Retriever</div>
+                    </div>
+                    <div class="pet-avatar">🐕</div>
+                </div>
+                <div class="pet-details">
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Age</div>
+                        <div class="pet-detail-value">3 years</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Weight</div>
+                        <div class="pet-detail-value">28 kg</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Last Visit</div>
+                        <div class="pet-detail-value">Dec 10, 2024</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Next Vaccination</div>
+                        <div class="pet-detail-value">Jan 15, 2025</div>
+                    </div>
+                </div>
+                <div class="pet-actions">
+                    <button class="btn btn-primary" onclick="viewPetHistory('bella')">View History</button>
+                    <button class="btn btn-outline" onclick="bookAppointment('bella')">Book Appointment</button>
+                </div>
+            </div>
+
+            <div class="pet-card fade-in">
+                <div class="pet-header">
+                    <div class="pet-info">
+                        <h3>Bella</h3>
+                        <div class="pet-breed">Golden Retriever</div>
+                    </div>
+                    <div class="pet-avatar">🐕</div>
+                </div>
+                <div class="pet-details">
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Age</div>
+                        <div class="pet-detail-value">3 years</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Weight</div>
+                        <div class="pet-detail-value">28 kg</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Last Visit</div>
+                        <div class="pet-detail-value">Dec 10, 2024</div>
+                    </div>
+                    <div class="pet-detail">
+                        <div class="pet-detail-label">Next Vaccination</div>
+                        <div class="pet-detail-value">Jan 15, 2025</div>
+                    </div>
+                </div>
+                <div class="pet-actions">
+                    <button class="btn btn-primary" onclick="viewPetHistory('bella')">View History</button>
+                    <button class="btn btn-outline" onclick="bookAppointment('bella')">Book Appointment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
