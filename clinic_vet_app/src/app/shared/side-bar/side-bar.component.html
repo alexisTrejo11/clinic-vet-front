@@ -1,0 +1,10 @@
+<nav class="sidebar">
+    @for (item of getSideBarItems(); track $index) {
+    <div class="nav-item" (click)="onItemClick(item.name)" [class.active]="item.name === activeItem">
+        <span class="nav-icon">{{ item.icon }}</span>
+        <span>{{ item.name }}</span>
+
+    </div>
+    }
+
+</nav>

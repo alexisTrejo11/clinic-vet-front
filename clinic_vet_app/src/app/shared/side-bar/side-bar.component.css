@@ -1,0 +1,43 @@
+.sidebar {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+
+    /* Adjust height to fit content */
+    height: fit-content;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+
+    /* Smooth transition for hover effects */
+    transition: all 0.3s ease;
+
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #64748b;
+}
+
+nav .nav-item:hover {
+    background: #f1f5f9;
+    color: #333f50;
+}
+
+nav .nav-item.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+
+
+.nav-icon {
+    font-size: 1.5rem;
+    margin-right: 0.15rem;
+}
