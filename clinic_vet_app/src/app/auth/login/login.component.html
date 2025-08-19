@@ -4,34 +4,77 @@
     <div class="auth-container">
         <div class="auth-header">
             <h1>Welcome Back</h1>
-            <p>Log in to your Clinica Animal+ account to access premium veterinary services</p>
+            <p>Sign in to your VetCare+ account</p>
         </div>
 
         <div class="auth-body">
-            <form action="">
+            <!-- Mensajes de estado -->
+            <div *ngIf="errorMessage" class="alert alert-error">
+                <i class="icon-error">⚠️</i>
+                {{ errorMessage }}
+            </div>
+
+            <div *ngIf="successMessage" class="alert alert-success">
+                <i class="icon-success">✅</i>
+                {{ successMessage }}
+            </div>
+
+            <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" novalidate>
                 <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" placeholder="Enter your email address" />
+                    <label for="email">Email</label>
+                    <input type="email" id="email" formControlName="email" class="form-control"
+                        [class.error]="isFieldInvalid('email')" placeholder="your@email.com" autocomplete="email">
+                    <div *ngIf="isFieldInvalid('email')" class="error-message">
+                        {{ getFieldError('email') }}
+                    </div>
                 </div>
 
                 <div class="form-group">
                     <label for="password">Password</label>
-                    <input type="password" id="password" placeholder="Enter your password" />
+                    <input type="password" id="password" formControlName="password" class="form-control"
+                        [class.error]="isFieldInvalid('password')" placeholder="••••••••"
+                        autocomplete="current-password">
+                    <div *ngIf="isFieldInvalid('password')" class="error-message">
+                        {{ getFieldError('password') }}
+                    </div>
                 </div>
 
-                <div class="form-group remember-me">
-                    <input type="checkbox" id="rememberMe" />
-                    <label for="rememberMe">Remember Me</label>
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="rememberMe" formControlName="rememberMe">
+                        <label for="rememberMe">Remember me</label>
+                    </div>
+
+                    <a href="#" (click)="navigateToForgotPassword(); $event.preventDefault()" class="forgot-password">
+                        Forgot password?
+                    </a>
                 </div>
 
-                <button type="submit" class="btn btn-primary">Log In</button>
+                <button type="submit" class="btn btn-primary" [disabled]="isLoading" [class.loading]="isLoading">
+                    <span *ngIf="!isLoading">Sign In</span>
+                    <span *ngIf="isLoading">
+                        <i class="spinner">⏳</i> Signing In...
+                    </span>
+                </button>
+
+                <div class="divider">
+                    <span>or</span>
+                </div>
+
+                <div class="social-login">
+                    <button type="button" class="btn btn-google">
+                        <i class="google-icon">🔍</i>
+                        Continue with Google
+                    </button>
+                </div>
+
+                <div class="auth-footer">
+                    Don't have an account?
+                    <a href="#" (click)="navigateToSignup(); $event.preventDefault()">Sign up</a>
+                </div>
             </form>
-
-            <p class="signup-link">
-                Don't have an account? <a href="/signup">Sign Up</a>
-            </p>
-
         </div>
     </div>
 </section>
+
 <app-footer></app-footer>
